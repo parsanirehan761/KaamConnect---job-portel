@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" fill="none" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="cg-31" x1="0" y1="0" x2="960" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#CFF1E8"/>
+      <stop offset="100%" stop-color="#EEFBF7"/>
+    </linearGradient>
+    <radialGradient id="orb-31" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(737 75) rotate(90) scale(190 320)">
+      <stop offset="0%" stop-color="#8CCFF0" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#8CCFF0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="280" fill="url(#cg-31)"/>
+  <rect width="960" height="280" fill="url(#orb-31)"/>
+  <circle cx="163" cy="207" r="110" fill="#1B4332" fill-opacity="0.07"/>
+  
+      <g stroke="#1B4332" stroke-opacity="0.22" stroke-width="2">
+        <line x1="517" y1="57" x2="647" y2="117"/>
+        <line x1="647" y1="117" x2="777" y2="49"/>
+        <line x1="647" y1="117" x2="742" y2="185"/>
+        <line x1="777" y1="49" x2="857" y2="127"/>
+      </g>
+      <circle cx="517" cy="57" r="9" fill="#8CCFF0" fill-opacity="0.7"/>
+      <circle cx="647" cy="117" r="14" fill="#1B4332" fill-opacity="0.26"/>
+      <circle cx="777" cy="49" r="10" fill="#F1843B" fill-opacity="0.55"/>
+      <circle cx="742" cy="185" r="8" fill="#1B4332" fill-opacity="0.3"/>
+      <rect x="103" y="40" width="90" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.45"/>
+  <circle cx="894" cy="208.5" r="6" fill="#F1843B" fill-opacity="0.65"/>
+</svg>
